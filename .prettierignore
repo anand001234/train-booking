@@ -1,0 +1,15 @@
+dist/
+build/
+out/
+coverage/
+*.min.js
+*.min.css
+node_modules/
+.git/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+*.generated.*
+.env*
+!.env.example
+public/vendor/
